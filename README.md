@@ -67,4 +67,4 @@ The goals, research questions, experiment design and decisions are mine. Most of
 
 ## Contact
 
-Recep Efe Çakan · recepcakan773@gmail.com · GitHub: [SamurayJax](https://github.com/SamurayJax)
+Recep Efe Çakan · GitHub: [SamurayJax](https://github.com/SamurayJax)
